@@ -1,0 +1,510 @@
+{
+  "note": "Two edge families, deliberately kept apart. `influenced` = documented historical transmission (edge carries the basis). `dialogues` = a comparative bridge across traditions or eras; it is NOT a claim of influence and is stored as such. Every edge carries an `evidence` string that the UI shows, so the graph can never assert a lineage without saying why.",
+  "themes": [
+    {
+      "id": "control",
+      "name": "Control",
+      "name_zh": "可控与不可控"
+    },
+    {
+      "id": "meaning",
+      "name": "Meaning",
+      "name_zh": "意义"
+    },
+    {
+      "id": "action",
+      "name": "Action",
+      "name_zh": "行动"
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "name_zh": "学习"
+    },
+    {
+      "id": "adversity",
+      "name": "Adversity",
+      "name_zh": "逆境"
+    },
+    {
+      "id": "desire",
+      "name": "Desire",
+      "name_zh": "欲望"
+    },
+    {
+      "id": "self",
+      "name": "Self",
+      "name_zh": "自我"
+    },
+    {
+      "id": "others",
+      "name": "Others",
+      "name_zh": "与他人"
+    },
+    {
+      "id": "strategy",
+      "name": "Strategy",
+      "name_zh": "谋略与制度"
+    }
+  ],
+  "sageThemes": {
+    "1": [
+      "self",
+      "desire",
+      "control"
+    ],
+    "2": [
+      "control",
+      "strategy",
+      "desire"
+    ],
+    "3": [
+      "learning",
+      "others",
+      "meaning"
+    ],
+    "4": [
+      "self",
+      "meaning",
+      "action"
+    ],
+    "5": [
+      "action",
+      "self",
+      "learning"
+    ],
+    "6": [
+      "action",
+      "learning",
+      "adversity"
+    ],
+    "7": [
+      "strategy",
+      "control"
+    ],
+    "8": [
+      "others",
+      "strategy"
+    ],
+    "9": [
+      "adversity",
+      "self"
+    ],
+    "10": [
+      "adversity",
+      "meaning"
+    ],
+    "11": [
+      "strategy",
+      "others"
+    ],
+    "12": [
+      "action",
+      "others"
+    ],
+    "13": [
+      "learning",
+      "action"
+    ],
+    "14": [
+      "control",
+      "desire"
+    ],
+    "15": [
+      "meaning",
+      "learning"
+    ],
+    "16": [
+      "learning",
+      "self"
+    ],
+    "17": [
+      "learning",
+      "action",
+      "adversity"
+    ],
+    "18": [
+      "self",
+      "others"
+    ],
+    "19": [
+      "self",
+      "desire",
+      "adversity"
+    ],
+    "20": [
+      "self",
+      "control"
+    ],
+    "21": [
+      "learning",
+      "self"
+    ],
+    "22": [
+      "control",
+      "adversity",
+      "desire"
+    ],
+    "23": [
+      "self",
+      "meaning",
+      "action"
+    ],
+    "24": [
+      "desire",
+      "meaning"
+    ],
+    "25": [
+      "action",
+      "learning",
+      "self"
+    ],
+    "26": [
+      "learning",
+      "action"
+    ],
+    "27": [
+      "action",
+      "strategy"
+    ],
+    "28": [
+      "learning",
+      "strategy"
+    ],
+    "29": [
+      "strategy",
+      "learning"
+    ],
+    "30": [
+      "control",
+      "adversity",
+      "strategy"
+    ],
+    "31": [
+      "self",
+      "others",
+      "control"
+    ],
+    "32": [
+      "action",
+      "meaning",
+      "self"
+    ],
+    "33": [
+      "strategy",
+      "desire",
+      "self"
+    ],
+    "34": [
+      "meaning",
+      "adversity",
+      "self"
+    ],
+    "35": [
+      "learning",
+      "self"
+    ],
+    "36": [
+      "self",
+      "adversity"
+    ]
+  },
+  "influenced": [
+    {
+      "from": 2,
+      "to": 1,
+      "evidence": "《庄子》大量化用《老子》文句，道家由是成派（老子→庄子为通说）",
+      "evidence_en": "Zhuangzi reworks Laozi's phrasing throughout; the Laozi-to-Zhuangzi line is the standard account of how Daoism became a school."
+    },
+    {
+      "from": 2,
+      "to": 11,
+      "evidence": "《韩非子》有《解老》《喻老》两篇，是现存最早的老子注",
+      "evidence_en": "Two chapters of the Han Feizi, 'Explaining the Laozi' and 'Illustrating the Laozi', are the oldest surviving commentary on it."
+    },
+    {
+      "from": 14,
+      "to": 1,
+      "evidence": "《庄子》多引列子言行，列子在庄子之前",
+      "evidence_en": "The Zhuangzi quotes Liezi's sayings and deeds; Liezi is taken to come before him."
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "evidence": "孟子自述私淑孔子，思孟学派一系",
+      "evidence_en": "Mencius describes himself as a private admirer of Confucius; the Si-Meng line runs through him."
+    },
+    {
+      "from": 3,
+      "to": 13,
+      "evidence": "荀子以孔子为宗，惟其性恶说与孟子分途",
+      "evidence_en": "Xunzi takes Confucius as his master, though his claim that human nature is bad splits him from Mencius."
+    },
+    {
+      "from": 13,
+      "to": 11,
+      "evidence": "《史记·老子韩非列传》载韩非师事荀卿",
+      "evidence_en": "The Records of the Grand Historian states that Han Fei studied under Xun Qing."
+    },
+    {
+      "from": 4,
+      "to": 16,
+      "evidence": "朱熹以孟子为道统承续，四书并立",
+      "evidence_en": "Zhu Xi placed Mencius in the orthodox transmission and fixed the Four Books as the canon."
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "evidence": "阳明良知说直承孟子'良知良能'",
+      "evidence_en": "Yangming's 'innate knowing' is drawn directly from Mencius on the good nature."
+    },
+    {
+      "from": 16,
+      "to": 5,
+      "evidence": "阳明早年循朱子格物之路，后反其说而立致良知",
+      "evidence_en": "Yangming began inside Zhu Xi's programme of investigating things, then reversed it to arrive at innate knowing."
+    },
+    {
+      "from": 16,
+      "to": 15,
+      "evidence": "张载气学为理学先声，朱熹编《近思录》录其说",
+      "evidence_en": "Zhang Zai's qi cosmology opened the way for neo-Confucianism; Zhu Xi included him in the Reflections on Things at Hand."
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "evidence": "曾国藩日课研读阳明，家书中屡引'知行'",
+      "evidence_en": "Zeng Guofan read Yangming in his daily regimen and quotes 'knowing and acting' repeatedly in his letters home."
+    },
+    {
+      "from": 5,
+      "to": 32,
+      "evidence": "稻盛和夫公开以阳明学为经营哲学源头",
+      "evidence_en": "Inamori publicly names Yangming's school as the root of his management philosophy."
+    },
+    {
+      "from": 19,
+      "to": 9,
+      "evidence": "苏轼遍和陶诗，自谓'吾于诗人无所甚好，独好渊明'",
+      "evidence_en": "Su Shi matched every one of Tao's poems and wrote that of all poets he loved only Yuanming."
+    },
+    {
+      "from": 21,
+      "to": 36,
+      "evidence": "蒙田《随笔》以苏格拉底为'最完整的人'，反复引述",
+      "evidence_en": "Montaigne calls Socrates the most complete of men and quotes him on nearly every other page."
+    },
+    {
+      "from": 24,
+      "to": 23,
+      "evidence": "尼采早年读叔本华《作为意志和表象的世界》，自述受其决定",
+      "evidence_en": "Nietzsche read The World as Will and Representation early and said Schopenhauer had decided his own questions."
+    },
+    {
+      "from": 25,
+      "to": 28,
+      "evidence": "芒格多次推重富兰克林的自省日课与格言体",
+      "evidence_en": "Munger repeatedly recommends Franklin's self-audit and his aphoristic habit of mind."
+    },
+    {
+      "from": 28,
+      "to": 33,
+      "evidence": "纳瓦尔公开推重芒格的多元思维模型",
+      "evidence_en": "Naval publicly credits Munger's latticework of mental models."
+    },
+    {
+      "from": 20,
+      "to": 5,
+      "evidence": "阳明心学吸收禅宗'直指本心'，学界通称'阳明禅'",
+      "evidence_en": "Yangming's school absorbed Chan's 'point straight at the mind'; scholars call it 'Yangming Chan'."
+    },
+    {
+      "from": 1,
+      "to": 20,
+      "evidence": "禅宗大量借用《庄子》语汇与'无心''自然'之说（思想影响，非师承）",
+      "evidence_en": "Chan Buddhism borrowed heavily from Zhuangzi's vocabulary of 'no-mind' and 'naturalness' — an influence, not a lineage."
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "evidence": "斯多葛学派自认承苏格拉底一脉，爱比克泰德反复引述苏格拉底",
+      "evidence_en": "The Stoics claimed the Socratic line; Epictetus quotes Socrates constantly."
+    },
+    {
+      "from": 35,
+      "to": 31,
+      "evidence": "卡尼曼以'系统一/系统二'承接近代对理性自明的怀疑脉络（非直接师承，标为思想史关联）",
+      "evidence_en": "Kahneman's System 1 / System 2 continues the modern suspicion of self-transparent reason — a history-of-ideas link, not a lineage."
+    }
+  ],
+  "dialogues": [
+    {
+      "a": 1,
+      "b": 22,
+      "theme": "control",
+      "evidence": "庄子'无用之用'与斯多葛'可控/不可控之分'在同一处下手：先划定评价权归谁",
+      "evidence_en": "Zhuangzi's 'usefulness of the useless' and the Stoic 'up to us / not up to us' cut at the same joint: first decide who owns the right to judge."
+    },
+    {
+      "a": 1,
+      "b": 24,
+      "theme": "desire",
+      "evidence": "庄子齐物与叔本华'欲望即痛苦'都把'追逐'本身当病灶，解法却相反：一个消解分别，一个否定意志",
+      "evidence_en": "Both treat striving itself as the wound; the cures are opposite — one dissolves distinctions, the other denies the will."
+    },
+    {
+      "a": 1,
+      "b": 31,
+      "theme": "self",
+      "evidence": "庄子'以物易性'与卡尼曼'系统一'都在说：你以为的判断，其实是被外物写好的",
+      "evidence_en": "Zhuangzi's 'trading your nature for a thing' and Kahneman's System 1 say the same: what feels like your judgement was written by something outside you."
+    },
+    {
+      "a": 2,
+      "b": 30,
+      "theme": "control",
+      "evidence": "'柔弱胜刚强'与'反脆弱'是同一结构：从波动中获益而非抵抗波动",
+      "evidence_en": "'The soft overcomes the hard' and 'antifragile' share one structure: gain from volatility instead of resisting it."
+    },
+    {
+      "a": 3,
+      "b": 21,
+      "theme": "learning",
+      "evidence": "孔子'知之为知之，不知为不知'与苏格拉底'自知其无知'，教师姿态同源",
+      "evidence_en": "Confucius on 'when you know a thing, say you know it' and Socrates on knowing that he does not know: the same posture for a teacher."
+    },
+    {
+      "a": 5,
+      "b": 34,
+      "theme": "meaning",
+      "evidence": "知行合一与意义意志都要求：意义不能停留在想通，必须被行动兑现",
+      "evidence_en": "Both refuse to let meaning stop at insight; it has to be paid for in action."
+    },
+    {
+      "a": 5,
+      "b": 23,
+      "theme": "self",
+      "evidence": "致良知与'自我立法'都把价值来源从外部权威收回自身",
+      "evidence_en": "Innate knowing and self-legislation both take the source of value back from external authority."
+    },
+    {
+      "a": 6,
+      "b": 25,
+      "theme": "action",
+      "evidence": "曾氏日课与富兰克林十三条，都是靠可勾选的日表改造自己",
+      "evidence_en": "Zeng's daily ledger and Franklin's thirteen virtues: the same technology, a checklist that remakes the person who keeps it."
+    },
+    {
+      "a": 9,
+      "b": 36,
+      "theme": "adversity",
+      "evidence": "乌台诗案后的苏轼与退隐书房的蒙田，都把'自己'变成观察对象来渡过难关",
+      "evidence_en": "Su Shi after the poetry-case exile and Montaigne in his tower both turned the self into an object of study in order to survive."
+    },
+    {
+      "a": 10,
+      "b": 34,
+      "theme": "meaning",
+      "evidence": "发愤著书与意义疗法：苦难本身无意义，是作品给了它意义",
+      "evidence_en": "Writing out of indignation and logotherapy agree that suffering has no meaning until a work gives it one."
+    },
+    {
+      "a": 11,
+      "b": 29,
+      "theme": "strategy",
+      "evidence": "法家'法、术、势'与达里奥'原则系统化'，都是把人际判断写成可执行的规则",
+      "evidence_en": "Legalist law, method and position, and Dalio's written principles: both turn human judgement into rules that can be executed."
+    },
+    {
+      "a": 12,
+      "b": 27,
+      "theme": "action",
+      "evidence": "墨子'摩顶放踵'的实行与德鲁克'有效性可学'，都拒绝把善意当成果",
+      "evidence_en": "Mozi's shoulder-brushing exertion and Drucker's 'effectiveness can be learned' both refuse to count good intentions as results."
+    },
+    {
+      "a": 13,
+      "b": 28,
+      "theme": "learning",
+      "evidence": "'积土成山'的累积与'多元思维模型'的格栅，都是靠叠加而非顿悟",
+      "evidence_en": "'Heap earth to make a mountain' and the latticework of models: accumulation, not sudden enlightenment."
+    },
+    {
+      "a": 15,
+      "b": 34,
+      "theme": "meaning",
+      "evidence": "'为天地立心'与'意义意志'：把个人处境接到一个更大的坐标上",
+      "evidence_en": "'Set your heart on heaven and earth' and the will to meaning: hook a private situation to a larger coordinate system."
+    },
+    {
+      "a": 18,
+      "b": 23,
+      "theme": "self",
+      "evidence": "嵇康'越名教而任自然'与尼采'重估一切价值'，都以自我立法对抗现成规矩",
+      "evidence_en": "Ji Kang's 'overstep the prevailing moral code and follow nature' and Nietzsche's revaluation: self-legislation against ready-made rules."
+    },
+    {
+      "a": 19,
+      "b": 33,
+      "theme": "desire",
+      "evidence": "陶渊明'归去来'与纳瓦尔'退休是不再为不想做的事出卖时间'，退出即自由",
+      "evidence_en": "Tao's return home and Naval's 'retirement is not selling your time for what you don't want': exit as freedom."
+    },
+    {
+      "a": 26,
+      "b": 9,
+      "theme": "learning",
+      "evidence": "达芬奇与苏轼：一个把解剖、工程、绘画并置，一个把诗、书、画、水利并置，方法都是跨界迁移",
+      "evidence_en": "Leonardo set anatomy, engineering and painting side by side; Su Shi set poetry, calligraphy, painting and waterworks — the method is cross-domain transfer."
+    },
+    {
+      "a": 20,
+      "b": 22,
+      "theme": "self",
+      "evidence": "慧能'本来无一物'与斯多葛'判断在我'，都把自由放在反应而非处境上",
+      "evidence_en": "'Originally there is not a single thing' and 'judgement is up to us': freedom sits in the response, not the situation."
+    },
+    {
+      "a": 35,
+      "b": 16,
+      "theme": "learning",
+      "evidence": "笛卡尔'系统怀疑'与朱熹'格物穷理'，都是先造方法再用方法",
+      "evidence_en": "Cartesian systematic doubt and Zhu Xi's exhaustive investigation: build the method first, then use it."
+    },
+    {
+      "a": 8,
+      "b": 31,
+      "theme": "others",
+      "evidence": "鬼谷子的'揣情'与卡尼曼的偏误清单：说服与误判共用同一张人性地图",
+      "evidence_en": "Guiguzi's 'sounding out the feelings' and Kahneman's bias list run on the same map of human nature."
+    },
+    {
+      "a": 17,
+      "b": 30,
+      "theme": "adversity",
+      "evidence": "王夫之在亡国后重写体系、塔勒布在危机中下注：都把崩坏当作重建的入口",
+      "evidence_en": "Wang Fuzhi rebuilt his system after the dynasty fell; Taleb bets inside crises: collapse as the entrance to reconstruction."
+    },
+    {
+      "a": 4,
+      "b": 23,
+      "theme": "self",
+      "evidence": "孟子'万物皆备于我'与尼采'成为你自己'，都拒绝把自我交给外部尺度（结论同、路径反）",
+      "evidence_en": "'All things are complete in me' and 'become who you are' both refuse an external yardstick — same conclusion, opposite roads."
+    },
+    {
+      "a": 7,
+      "b": 31,
+      "theme": "strategy",
+      "evidence": "孙子'先为不可胜'与卡尼曼'先防已知偏误'，都是先消除己方失误再谈取胜",
+      "evidence_en": "'First make yourself invincible' and 'first guard against known biases': remove your own errors before talking about winning."
+    },
+    {
+      "a": 32,
+      "b": 27,
+      "theme": "action",
+      "evidence": "稻盛'现场有神灵'与德鲁克'管理是实践'，都反对在抽象层解决具体问题",
+      "evidence_en": "'The gods are on the shop floor' and 'management is practice': both refuse to solve concrete problems at the abstract level."
+    }
+  ]
+}

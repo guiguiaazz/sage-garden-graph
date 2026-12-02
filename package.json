@@ -1,0 +1,29 @@
+{
+  "name": "sage-garden-graph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A connected-context agent over a graph of 36 thinkers, 45 documented edges and a citation gate that refuses quotes the graph cannot prove.",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "seed": "node scripts/seed.mjs",
+    "test": "node test/gate.test.mjs"
+  },
+  "keywords": [
+    "neo4j",
+    "relate",
+    "graph",
+    "agents",
+    "citation-verification"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@relate/relate": "^1.5.0",
+    "express": "^5.3.0"
+  }
+}
+

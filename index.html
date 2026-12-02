@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='12' fill='%23d9b36a'/></svg>" />
+<title>Sage Garden Graph — connected context for a wisdom agent</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark">◉</span>
+    <div>
+      <h1>Sage Garden <em>Graph</em></h1>
+      <p>36 sages · one embedded graph · three agents · nothing to deploy</p>
+    </div>
+  </div>
+  <div class="stats" id="stats">loading graph…</div>
+</header>
+
+<main class="layout">
+  <section class="panel col-ask">
+    <h2>Where are you stuck today</h2>
+    <textarea id="q" rows="3" placeholder="e.g. I keep comparing myself to classmates and freeze when they get ahead"></textarea>
+    <div class="chips" id="examples"></div>
+    <button id="ask" class="primary">Ask the graph</button>
+
+    <details class="router">
+      <summary>Router (optional, BYOK)</summary>
+      <p class="hint">Leave empty to use the deterministic composer. If filled, your own OpenAI-compatible endpoint is used for the final write-up; the key rides this one request and is never stored.</p>
+      <label>Base URL<input id="llmBase" placeholder="https://api.openai.com/v1" /></label>
+      <label>Model<input id="llmModel" placeholder="gpt-4o-mini" /></label>
+      <label>API Key<input id="llmKey" type="password" placeholder="sk-…" /></label>
+    </details>
+
+    <div class="memory">
+      <h3>The graph remembers</h3>
+      <ul id="memList"><li class="muted">Nothing yet. Every question is stored as connected facts, so the graph can point out when the same root shows up twice.</li></ul>
+    </div>
+  </section>
+
+  <section class="stage">
+    <canvas id="graph"></canvas>
+    <div class="legend">
+      <span><i class="dot sage"></i>sage</span>
+      <span><i class="dot theme"></i>theme</span>
+      <span><i class="line dlg"></i>cross-tradition dialogue</span>
+      <span><i class="line inf"></i>documented lineage</span>
+    </div>
+    <div class="tooltip" id="tip" hidden></div>
+    <div class="stage-hint" id="stageHint">click a sage to see who it connects to</div>
+  </section>
+
+  <section class="panel col-answer">
+    <div id="answerBody" class="empty">Ask something, and watch the graph show how two people end up in the same conversation.</div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
+
