@@ -6,6 +6,8 @@ Built for the [Relate by Neo4j Hackathon](https://devpost.com) — theme: *Conte
 
 ![answer view](shots/04-proof.png)
 
+**Demo video (68 s, screen recording, captions on screen, no audio):** https://youtu.be/2JquS7NArrM
+
 ---
 
 ## The problem with "who should I read?"
