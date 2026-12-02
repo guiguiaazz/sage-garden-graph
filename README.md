@@ -66,8 +66,8 @@ Requires Node 20+. No database server, no Docker, no account.
 
 ```bash
 npm install
-npm run seed      # builds data/sages.rl — 143 nodes, 241 relationships, ~70 ms
-npm start         # http://localhost:5178
+npm start         # http://localhost:5178 — the graph file ships with the repo
+npm run seed      # optional: rebuild data/sages.rl from seed/*.json (143 nodes, 241 relationships, ~70 ms)
 ```
 
 `npm test` runs the citation-gate test against a deliberately misbehaving mock model that returns one true quote, one silently altered quote, and one quote from a sage outside the dossier. Expected: 1 kept, 2 refused.
@@ -76,9 +76,9 @@ Optional, to use your own model instead of the deterministic writer: open **Rout
 
 ---
 
-## How Relate is used
+## How it uses Relate
 
-The whole store is `@relate/relate` — an embedded graph database, one file on disk (`data/sages.rl`), no server to run:
+**Mode: single file.** The whole store is `@relate/relate` — an embedded graph database, one file on disk (`data/sages.rl`, 196 KB, committed to this repo), no server to run. Why this mode: the knowledge base *is* the product, so it should ship as one artifact — cloneable, diffable, openable read-only by the test suite, and rebuildable from `seed/*.json` in 70 ms when the edges change. `src/graph.mjs` opens it with `Database.open(DB_PATH, { readOnly })`, seeds it on first run if it is empty, and every agent talks to it through `conn.query(cypher, params)`:
 
 ```js
 import { Database } from "@relate/relate";
